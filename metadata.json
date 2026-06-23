@@ -1,0 +1,8 @@
+{
+  "name": "iPAS 2.0 Unified Governance Dashboard",
+  "description": "Integrated Governance Command Center for Maharashtra Government officials, featuring real-time AI insights, financial analytics, and geospatial intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Geometric Balance Colors */
+  --color-gov-navy: #1a237e;
+  --color-gov-saffron: #ff9800;
+  --color-gov-white: #ffffff;
+  --color-gov-bg: #f4f6f9;
+  --color-text-main: #212121;
+  --color-text-muted: #757575;
+  --color-border-gray: #e0e0e0;
+  --color-success: #2e7d32;
+  --color-danger: #c62828;
+}
+
+@layer base {
+  body {
+    @apply bg-gov-bg text-text-main antialiased font-sans;
+  }
+}
+
+@layer components {
+  .geo-panel {
+    @apply bg-white rounded-[4px] border border-border-gray flex flex-col overflow-hidden shadow-sm;
+  }
+  
+  .geo-panel-header {
+    @apply px-4 py-3 border-b border-border-gray text-[13px] font-bold bg-[#fafafa] text-gov-navy flex justify-between items-center uppercase tracking-wider;
+  }
+  
+  .geo-panel-body {
+    @apply p-4 flex-1;
+  }
+
+  .geo-kpi-card {
+    @apply bg-white p-4 rounded-[4px] border-l-4 border-gov-navy shadow-sm flex flex-col justify-center transition-all duration-300 hover:shadow-md;
+  }
+
+  .tag {
+    @apply px-1.5 py-0.5 rounded-[2px] text-[9px] uppercase font-bold mr-1;
+  }
+
+  .tag-high { @apply bg-red-50 text-danger border border-red-100; }
+  .tag-mid { @apply bg-orange-50 text-gov-saffron border border-orange-100; }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
